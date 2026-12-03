@@ -1,176 +1,10 @@
-
-/* Hero Section */
-
-.hero {
-  background-color: #EFE3D3;
-  padding: 10px;
-  color: #70442D;
-}
-
-/* Main Heading */
-
-.hero h1 {
-  font-family: Georgia, serif;
-  font-size: 32px;
-  font-weight: normal;
-  margin: 0 0 12px;
-}
-
-/* Subtitle */
-
-.hero-subtitle {
-  color: #AC7D61;
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  margin: 0 0 12px;
-}
-
-/* Description */
-
-.hero-description {
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.5;
-  margin: 0 0 10px;
-}
-
-/* Button */
-
-.hero-button {
-  background-color: #5C755F;
-  color: #E2BEA6;
-  border: none;
-  border-radius: 30px;
-  padding: 12px 20px;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.hero-button:hover {
-  background-color: #49634D;
-}
-
-/* Italic Accent */
-
-.hero-accent {
-  color: #CDA88E;
-  font-family: Georgia, serif;
-  font-size: 18px;
-  font-style: italic;
-  margin: 12px 0;
-}
-
-/* Small Note */
-
-.hero-note {
-  color: #AC7D61;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  margin: 0;
-}
-
-
-
-
-
-/* Button Layout */
-
-.button-group {
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-  gap: 20px;
-  padding: 15px;
-}
-
-/* Shared Button Styles */
-
-.btn {
-  padding: 14px 35px;
-  border: none;
-  border-radius: 30px;
-  font-size: 18px;
-  font-family: Georgia, serif;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-  min-width: 170px;
-}
-
-/* Primary - Green */
-
-.btn-primary {
-  background-color: #5C755F;
-  color: #FFF8F0;
-  font-family: Arial, sans-serif;
-  font-weight: bold;
-}
-
-.btn-primary:hover,
-.btn-primary.hover-example {
-  background-color: #49634D;
-}
-
-/* Secondary - Brown */
-
-.btn-secondary {
-  background-color: #CDA88E;
-  color: #EFE3D3;
-  
-}
-
-.btn-secondary:hover,
-.btn-secondary.hover-example {
-  background-color: #AC7D61;
-}
-
-/* Soft - Pink */
-
-.btn-soft {
-  background-color: #E2BEA6;
-  color: #70442D;
-}
-
-.btn-soft:hover,
-.btn-soft.hover-example {
-  background-color: #D9AD91;
-}
-
-/* Responsive Layout */
-
-@media (max-width: 600px) {
-  .button-group {
-    flex-direction: column;
-  }
-
-  .btn {
-    width: 100%;
-  }
-}
-
-
-
-
-
-
-
-
-
-/*  HEADERS */
-
-
-
-
-
-
-
-
-
-
-
 /*  3. HEADER MINIMAL  */
 
+
+.botanical-divider {
+  height: 80px;
+  border-left: 2px solid #AC7D61;
+}
 
 .header-minimal {
   display: flex;
@@ -267,3 +101,8 @@
     flex-wrap: wrap;
   }
 }
+
+
+
+
+
