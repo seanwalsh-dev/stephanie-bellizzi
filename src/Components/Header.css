@@ -1,3 +1,14 @@
+:root {
+  --cream: #F7F0E6;
+  --brown: #AC7D61;
+  --dark-brown: #704D3D;
+  --light-brown: #CDA88E;
+  --green: #7C846D;
+  --dark-green: #626B55;
+}
+
+
+
 /* ================================
   HEADER
 ================================ */
@@ -9,8 +20,7 @@
   gap: 30px;
   width: 100%;
   padding: 26px 4%;
-  background: #F7F0E6;
-  box-sizing: border-box;
+  background: var(--cream);
 }
 
 
@@ -91,7 +101,7 @@
   justify-content: center;
   padding: 17px 30px;
   border-radius: 50px;
-  background: #5C755F;
+  background: var(--green);
   color: #F7F0E6;
   font-family: Georgia, serif;
   font-weight: bold;
@@ -102,7 +112,7 @@
 }
 
 .minimal-button:hover {
-  background: #49634E;
+  background: var(--dark-green);
 }
 
 .minimal-button:focus-visible,
