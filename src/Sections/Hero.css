@@ -74,7 +74,8 @@
   border-radius: 30px;
   background-color: #7C846D;
   color: white;
-  font-family: Arial, sans-serif;
+  font-family: Georgia, serif;
+  font-weight: bold;
   font-size: 13px;
   text-decoration: none;
   transition: background-color 0.2s ease;
