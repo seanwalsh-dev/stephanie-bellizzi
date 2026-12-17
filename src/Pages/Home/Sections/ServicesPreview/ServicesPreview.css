@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500&display=swap');
+
+.support-section {
+  background-color: #EFE8DE;
+  padding: 5.5rem 1.5rem 6rem;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #3E3026;
+}
+
+.support-section__container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.support-section__heading {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.25rem, 3.8vw, 3rem);
+  font-weight: 500;
+  line-height: 1.15;
+  text-align: center;
+  color: #3E3026;
+  margin: 0 0 3.25rem;
+}
+
+.support-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+.support-card {
+  background-color: #FAF7F2;
+  /* Soft arch top with gently rounded bottom corners */
+  border-radius: 180px 180px 20px 20px;
+  padding: 4.25rem 2.25rem 2.75rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow:
+    0 16px 36px rgba(62, 48, 38, 0.08),
+    0 4px 12px rgba(62, 48, 38, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.support-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 22px 44px rgba(62, 48, 38, 0.12),
+    0 6px 16px rgba(62, 48, 38, 0.05);
+}
+
+.support-card__icon-wrap {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.35rem;
+}
+
+.support-card__icon {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
+.support-card__title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #3E3026;
+  margin: 0 0 0.85rem;
+}
+
+.support-card__description {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #4A3C31;
+  margin: 0 0 1.75rem;
+  max-width: 28ch;
+}
+
+.support-card__link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #555E4A;
+  text-decoration: none;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.support-card__link:hover,
+.support-card__link:focus-visible {
+  color: #3E3026;
+  border-bottom-color: #626B56;
+  outline: none;
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  .support-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .support-card {
+    border-radius: 150px 150px 18px 18px;
+    padding: 3.5rem 1.75rem 2.25rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .support-section {
+    padding: 4rem 1.25rem 4.5rem;
+  }
+
+  .support-section__heading {
+    margin-bottom: 2.25rem;
+  }
+
+  .support-section__grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .support-card {
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 140px 140px 16px 16px;
+    padding: 3.25rem 1.5rem 2rem;
+  }
+}
