@@ -1,7 +1,8 @@
 // import React from 'react';
 import './Welcome.css';
 import welcomeImg from '../../../../assets/images/Home/Welcome/desk-journal-plant.jpeg'
-import plantIcon from '../../../../assets/icons/Home/Welcome/welcome-plant-icon.png'
+// import plantIcon from '../../../../assets/icons/Home/Welcome/welcome-plant-icon.png'
+import branchIcon from '../../../../assets/icons/Home/branch.png'
 
 export default function WelcomeSection({
   imageAlt = 'Sunlit oak desk with open journal, pen, and stoneware vase with an olive branch',
@@ -12,7 +13,7 @@ export default function WelcomeSection({
       <div className="welcome-section__container">
         <div className="welcome-section__card">
           <img 
-            src={plantIcon} 
+            src={branchIcon} 
             alt="" 
             className="welcome-section__icon" 
             aria-hidden="true" 
