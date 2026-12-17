@@ -1,0 +1,115 @@
+/* Optional font import if not already in index.html */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500&display=swap');
+
+.welcome-section {
+  background-color: #EFE8DE;
+  padding: 6rem 1.5rem;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.welcome-section__container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+}
+
+.welcome-section__card {
+  background-color: #FAF7F2;
+  padding: 3.75rem 6rem 3.75rem 3.75rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 45px rgba(62, 48, 38, 0.06);
+  position: relative;
+  z-index: 1;
+}
+
+.welcome-section__icon {
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.welcome-section__title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.4rem, 4vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.1;
+  color: #3E3026;
+  margin: 0 0 1.5rem;
+}
+
+.welcome-section__text {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: #4A3C31;
+  margin: 0 0 1.25rem;
+}
+
+.welcome-section__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding: 0.8rem 1.65rem;
+  border: 1px solid #626B56;
+  border-radius: 999px;
+  color: #3E3026;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.welcome-section__btn:hover,
+.welcome-section__btn:focus-visible {
+  background-color: #626B56;
+  color: #FAF7F2;
+  outline: none;
+}
+
+.welcome-section__media {
+  margin-left: -4rem;
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-section__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(62, 48, 38, 0.08);
+  display: block;
+}
+
+/* Tablet & Mobile */
+@media (max-width: 900px) {
+  .welcome-section {
+    padding: 4rem 1.25rem;
+  }
+
+  .welcome-section__container {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-section__card {
+    padding: 2.5rem 1.75rem 3.5rem;
+  }
+
+  .welcome-section__media {
+    margin-left: 0;
+    margin-top: -2rem;
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-section__card {
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .welcome-section__btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
