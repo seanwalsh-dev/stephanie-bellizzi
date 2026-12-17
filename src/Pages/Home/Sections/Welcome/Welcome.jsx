@@ -10,7 +10,7 @@ export default function WelcomeSection({
   return (
     <section className="welcome-section" id="welcome">
       <div className="welcome-section__container">
-        <div className="welcome-section__card"> //  TODO: add shadow
+        <div className="welcome-section__card">
           <img src={plantIcon} alt='plant icon' className="welcome-section__icon" />
 
           <h2 className="welcome-section__title">You’re Not Alone</h2>
