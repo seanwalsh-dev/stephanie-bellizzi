@@ -1,6 +1,6 @@
 import './App.css'
 import Header from './Components/Header'
-import Hero from './Pages/Home/Sections/Hero'
+import Home from "./Pages/Home/Home"
 
 
 
@@ -8,7 +8,7 @@ export default function App() {
   return (
     <>
     <Header />
-    <Hero />
+    <Home />
     </>
   );
 }
