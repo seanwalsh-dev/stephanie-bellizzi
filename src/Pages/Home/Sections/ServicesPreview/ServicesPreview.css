@@ -14,19 +14,26 @@
 
 .support-section__heading {
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(2.25rem, 3.8vw, 3rem);
-  font-weight: 500;
+  font-size: clamp(3rem, 3.8vw, 4rem);
+  font-weight: bold;
   line-height: 1.15;
   text-align: center;
   color: #3E3026;
   margin: 0 0 3.25rem;
 }
 
-.support-section__grid {
+/* .support-section__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.75rem;
   align-items: stretch;
+} */
+
+.support-section__grid {        /*  Added */
+  display: flex;
+  /* grid-template-columns: repeat(3, 1fr); */
+  gap: 1.75rem;
+  /* align-items: stretch; */
 }
 
 .support-card {
@@ -53,8 +60,8 @@
 }
 
 .support-card__icon-wrap {
-  width: 56px;
-  height: 56px;
+  width: 6rem;                  /*  added   */
+  height: 6rem;                  /*  added   */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -69,15 +76,17 @@
 
 .support-card__title {
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.55rem;
-  font-weight: 500;
+  /* font-size: 1.55rem; */
+  font-size: 2.25rem;                  /*  added   */
+  /* font-weight: 500; */
+  font-weight: bold;                  /*  added   */
   line-height: 1.25;
   color: #3E3026;
   margin: 0 0 0.85rem;
 }
 
 .support-card__description {
-  font-size: 0.92rem;
+  font-size: 1.25rem;
   line-height: 1.65;
   color: #4A3C31;
   margin: 0 0 1.75rem;
@@ -89,8 +98,8 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-size: 1.5rem;
+  font-weight: bold;
   color: #555E4A;
   text-decoration: none;
   padding-bottom: 0.2rem;
@@ -111,6 +120,12 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
   }
+  .support-section__grid {
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1.5rem;
+  }
 
   .support-card {
     border-radius: 150px 150px 18px 18px;
@@ -128,10 +143,10 @@
     margin-bottom: 2.25rem;
   }
 
-  .support-section__grid {
+  /* .support-section__grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
-  }
+  } */
 
   .support-card {
     max-width: 400px;
