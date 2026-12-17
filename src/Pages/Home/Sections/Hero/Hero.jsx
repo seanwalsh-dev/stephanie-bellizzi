@@ -1,5 +1,5 @@
 import './Hero.css'
-import heroImage from "../../../assets/chair-vase-hero-img.jpg";
+import heroImage from "../../../../assets/chair-vase-hero-img.jpg";
 
 export default function Hero() {
   return (

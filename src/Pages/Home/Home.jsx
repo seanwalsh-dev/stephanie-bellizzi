@@ -1,4 +1,4 @@
-import Hero from './Sections/Hero'
+import Hero from './Sections/Hero/Hero'
 
 export default function Home(){
   return(
