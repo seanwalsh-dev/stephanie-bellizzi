@@ -27,6 +27,8 @@
 .welcome-section__icon {
   display: block;
   margin-bottom: 1.5rem;
+  width: 6rem;
+  height: 6rem;
 }
 
 .welcome-section__title {
