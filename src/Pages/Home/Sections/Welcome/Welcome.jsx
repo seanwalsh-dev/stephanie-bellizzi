@@ -11,7 +11,12 @@ export default function WelcomeSection({
     <section className="welcome-section" id="welcome">
       <div className="welcome-section__container">
         <div className="welcome-section__card">
-          <img src={plantIcon} alt='plant icon' className="welcome-section__icon" />
+          <img 
+            src={plantIcon} 
+            alt="" 
+            className="welcome-section__icon" 
+            aria-hidden="true" 
+          />
 
           <h2 className="welcome-section__title">You’re Not Alone</h2>
 
