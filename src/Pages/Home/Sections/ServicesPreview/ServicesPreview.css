@@ -22,23 +22,13 @@
   margin: 0 0 3.25rem;
 }
 
-/* .support-section__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.75rem;
-  align-items: stretch;
-} */
-
-.support-section__grid {        /*  Added */
+.support-section__grid {
   display: flex;
-  /* grid-template-columns: repeat(3, 1fr); */
   gap: 1.75rem;
-  /* align-items: stretch; */
 }
 
 .support-card {
   background-color: #FAF7F2;
-  /* Soft arch top with gently rounded bottom corners */
   border-radius: 180px 180px 20px 20px;
   padding: 4.25rem 2.25rem 2.75rem;
   aspect-ratio: 3 / 4;
@@ -60,8 +50,8 @@
 }
 
 .support-card__icon-wrap {
-  width: 6rem;                  /*  added   */
-  height: 6rem;                  /*  added   */
+  width: 6rem;
+  height: 6rem; 
   display: flex;
   align-items: center;
   justify-content: center;
@@ -76,10 +66,8 @@
 
 .support-card__title {
   font-family: 'Cormorant Garamond', Georgia, serif;
-  /* font-size: 1.55rem; */
-  font-size: 2.25rem;                  /*  added   */
-  /* font-weight: 500; */
-  font-weight: bold;                  /*  added   */
+  font-size: 2.25rem;        
+  font-weight: bold;   
   line-height: 1.25;
   color: #3E3026;
   margin: 0 0 0.85rem;
@@ -142,11 +130,6 @@
   .support-section__heading {
     margin-bottom: 2.25rem;
   }
-
-  /* .support-section__grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  } */
 
   .support-card {
     max-width: 400px;
