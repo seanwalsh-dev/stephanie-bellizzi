@@ -34,6 +34,7 @@
   /* Soft arch top with gently rounded bottom corners */
   border-radius: 180px 180px 20px 20px;
   padding: 4.25rem 2.25rem 2.75rem;
+  aspect-ratio: 3 / 4;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -61,8 +62,8 @@
 }
 
 .support-card__icon {
-  width: 44px;
-  height: 44px;
+  width: 6rem;
+  height: 6rem;
   display: block;
 }
 
