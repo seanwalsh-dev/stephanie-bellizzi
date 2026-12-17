@@ -1,6 +1,6 @@
 import './App.css'
 import Header from './Components/Header'
-import Hero from './Sections/Hero'
+import Hero from './Pages/Hero'
 
 
 
