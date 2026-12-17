@@ -1,6 +1,6 @@
 // import React from 'react';
 import './Welcome.css';
-import welcomeImg from '../../../../assets/desk-journal-plant.jpeg'
+import welcomeImg from '../../../../assets/images/Home/Welcome/desk-journal-plant.jpeg'
 
 const OliveBranchIcon = ({ className = '' }) => (
   <svg
