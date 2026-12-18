@@ -1,26 +1,6 @@
 import './MeetStephanie.css';
 import stephanieImg from '../../../../assets/images/shared/steph-headshot.jpeg';
 
-const OliveSprigIcon = ({ className = '' }) => (
-  <svg
-    className={className}
-    width="28"
-    height="28"
-    viewBox="0 0 36 36"
-    fill="none"
-    stroke="#626B56"
-    strokeWidth="1.35"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M6 30C13 23 20 16 29 7" />
-    <path d="M16 20C12 20 9 17 9 13C13 13 16 16 16 20Z" />
-    <path d="M22 14C18 14 15 11 15 7C19 7 22 10 22 14Z" />
-    <path d="M20 16C24 16 27 19 27 23C23 23 20 20 20 16Z" />
-  </svg>
-);
-
 const HIGHLIGHTS = [
   '10 years of experience supporting children, teens, adults, families & older adults (65+)',
   'M.S.Ed. in School Psychology — CUNY Queens College',
@@ -48,13 +28,12 @@ export default function MeetStephanie({
         </div>
 
         <div className="meet-section__content">
-          <OliveSprigIcon className="meet-section__icon" />
 
           <h2 id="meet-heading" className="meet-section__title">
-            Meet Stephanie
+            Meet Stephanie Bellizzi, <span>LMHC, MSEd</span>
           </h2>
           <p className="meet-section__credentials">
-            Stephanie Bellizzi, LMHC, MSEd
+            Licensed Mental Health Counselor - Lake Grove & Wantagh, NY
           </p>
 
           <p className="meet-section__bio">
@@ -82,7 +61,8 @@ export default function MeetStephanie({
 
           <div className="meet-section__actions">
             <a href={ctaHref} className="meet-section__btn">
-              Book a Free 15-Min Consultation <span aria-hidden="true">→</span>
+              {/* Book a Free 15-Min Consultation <span aria-hidden="true">→</span> */}
+              Read My Story
             </a>
           </div>
         </div>

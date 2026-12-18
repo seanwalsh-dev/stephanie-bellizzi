@@ -55,7 +55,7 @@
 .meet-section__title {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(2.4rem, 4vw, 3.25rem);
-  font-weight: 500;
+  font-weight: bold;
   line-height: 1.08;
   color: #3E3026;
   margin: 0 0 0.4rem;
