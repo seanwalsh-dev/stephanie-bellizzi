@@ -31,28 +31,28 @@ export default function Header() {
         <a href="#services" onClick={closeMenu}>Services</a>
         <a href="#resources" onClick={closeMenu}>Resources</a>
         <a href="#contact" onClick={closeMenu}>Contact</a>
-      </nav>
 
-      {/* ACTIONS */}
-      <div className="minimal-actions">
-
-        <a href="#contact" className="minimal-button">
+        <a
+          href="#contact"
+          className="minimal-button"
+          onClick={closeMenu}
+        >
           Get in touch
         </a>
+      </nav>
 
-        <button
-          className={`hamburger-button ${menuOpen ? 'active' : ''}`}
-          onClick={() => setMenuOpen(prev => !prev)}
-          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          aria-expanded={menuOpen}
-          aria-controls="header-navigation"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-      </div>
+      {/* HAMBURGER */}
+      <button
+        className={`hamburger-button ${menuOpen ? 'active' : ''}`}
+        onClick={() => setMenuOpen(prev => !prev)}
+        aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+        aria-expanded={menuOpen}
+        aria-controls="header-navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
     </header>
   )
