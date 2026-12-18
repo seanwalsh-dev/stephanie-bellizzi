@@ -21,7 +21,7 @@
 
 .cta-banner__title {
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(2.2rem, 4vw, 3.1rem);
+  font-size: clamp(2.4rem, 4vw, 3.25rem);
   font-weight: 500;
   line-height: 1.12;
   color: #FAF7F2;

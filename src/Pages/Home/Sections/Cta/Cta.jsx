@@ -1,6 +1,5 @@
 import './Cta.css';
 
-
 export default function Cta({
   phoneDisplay = '(631) 557-5521',
   phoneHref = 'tel:+16315575521',
