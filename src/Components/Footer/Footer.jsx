@@ -21,8 +21,11 @@ export default function Footer({
           {/* Brand Column */}
           <div className="site-footer__brand">
             <a href="#welcome" className="site-footer__logo">
-              <span>Stephanie Bellizzi, LMHC, MSEd</span>
+              <span>STEPHANIE BELLIZZI</span>
             </a>
+            <p className="site-footer__subline">
+              Therapy for Growth & Healing
+            </p>
             <p className="site-footer__tagline">
               Compassionate, unhurried therapy for children, teens, adults,
               families, and older adults across New York.

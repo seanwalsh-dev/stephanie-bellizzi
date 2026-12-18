@@ -23,18 +23,32 @@
 .site-footer__logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.65rem;
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.45rem;
+  font-size: clamp(1.35rem, 2vw, 1.5rem);
   font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1.15;
   color: #FAF7F2;
   text-decoration: none;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.6rem;
 }
 
-.site-footer__logo-icon {
+/* .site-footer__logo-icon {
   color: #C7CEBE;
   flex-shrink: 0;
+} */
+
+/* Optional tracked uppercase sub-line to mirror the second reference image */
+.site-footer__subline {
+  margin: 0;
+  margin-bottom: 1rem;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #E3DDD2;
 }
 
 .site-footer__tagline {
