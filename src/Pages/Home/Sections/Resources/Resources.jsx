@@ -1,3 +1,5 @@
+//  TODO: update search code
+
 import { useState } from 'react';
 import './Resources.css';
 
@@ -33,6 +35,7 @@ export default function Resources({
   error = '',
   hasSearched = false,
 }) {
+  
   const [location, setLocation] = useState('');
   const [serviceType, setServiceType] = useState('');
 
