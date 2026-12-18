@@ -1,11 +1,11 @@
 import './Footer.css';
 
 const NAV_LINKS = [
-  { label: 'Welcome', href: '#welcome' },
-  { label: 'Areas of Support', href: '#services' },
-  { label: 'Meet Stephanie', href: '#about' },
-  { label: 'Resources', href: '#resources' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'About', href: '' },
+  { label: 'Services', href: '' },
+  { label: 'Resources', href: '' },
+  { label: 'Resources', href: '' },
+  { label: 'Contact', href: '' },
 ];
 
 export default function Footer({
