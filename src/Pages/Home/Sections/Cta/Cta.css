@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500&display=swap');
+
+.cta-banner {
+  background-color: #626B56;
+  color: #FAF7F2;
+  padding: 5.5rem 1.5rem;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.cta-banner__container {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-banner__icon {
+  display: block;
+  margin: 0 auto 1.15rem;
+  color: #E7E2D8;
+}
+
+.cta-banner__title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.2rem, 4vw, 3.1rem);
+  font-weight: 500;
+  line-height: 1.12;
+  color: #FAF7F2;
+  margin: 0 0 1rem;
+}
+
+.cta-banner__copy {
+  max-width: 58ch;
+  margin: 0 auto 2.25rem;
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: #F2ECE2;
+}
+
+.cta-banner__inline-link {
+  color: #FAF7F2;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cta-banner__inline-link:hover,
+.cta-banner__inline-link:focus-visible {
+  color: #EFE8DE;
+  outline: none;
+}
+
+.cta-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+.cta-banner__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.cta-banner__btn--primary {
+  background-color: #FAF7F2;
+  color: #3E3026;
+  border: 1px solid #FAF7F2;
+}
+
+.cta-banner__btn--primary:hover,
+.cta-banner__btn--primary:focus-visible {
+  background-color: #EFE8DE;
+  border-color: #EFE8DE;
+  outline: none;
+}
+
+.cta-banner__btn--secondary {
+  background-color: transparent;
+  color: #FAF7F2;
+  border: 1px solid rgba(250, 247, 242, 0.65);
+}
+
+.cta-banner__btn--secondary:hover,
+.cta-banner__btn--secondary:focus-visible {
+  background-color: rgba(250, 247, 242, 0.14);
+  border-color: #FAF7F2;
+  outline: none;
+}
+
+.cta-banner__meta {
+  margin: 2rem auto 0;
+  max-width: 62ch;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: #E3DDD2;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .cta-banner {
+    padding: 4rem 1.25rem;
+  }
+
+  .cta-banner__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cta-banner__btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
