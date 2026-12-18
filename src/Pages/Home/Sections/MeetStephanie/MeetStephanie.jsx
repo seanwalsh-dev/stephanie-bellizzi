@@ -30,8 +30,10 @@ export default function MeetStephanie({
         <div className="meet-section__content">
 
           <h2 id="meet-heading" className="meet-section__title">
-            Meet Stephanie Bellizzi, <span>LMHC, MSEd</span>
+            Meet <span className="meet-section__title-name">Stephanie Bellizzi</span>,
+            <span className="meet-section__title-credentials">LMHC, MSEd</span>
           </h2>
+
           <p className="meet-section__credentials">
             Licensed Mental Health Counselor - Lake Grove & Wantagh, NY
           </p>

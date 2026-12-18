@@ -61,6 +61,16 @@
   margin: 0 0 0.4rem;
 }
 
+.meet-section__title-name {
+  white-space: nowrap;
+}
+
+.meet-section__title-credentials {
+  display: block;
+}
+
+
+
 .meet-section__credentials {
   font-size: 0.95rem;
   font-weight: 500;
