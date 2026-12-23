@@ -36,8 +36,8 @@ export default function Footer({
           <nav className="site-footer__column" aria-label="Footer navigation">
             <h3 className="site-footer__heading">Explore</h3>
             <ul className="site-footer__list">
-              {NAV_LINKS.map(({ label, href }) => (
-                <li key={href}>
+              {NAV_LINKS.map(({ label, href }, index) => (
+                <li key={`${index}-${label}`}>
                   <a href={href} className="site-footer__link">
                     {label}
                   </a>
